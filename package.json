@@ -1,0 +1,22 @@
+{
+  "name": "password-generator",
+  "version": "2.0.0",
+  "description": "Генератор надёжных паролей: веб-интерфейс, CLI и модуль с криптостойкой генерацией (Web Crypto API)",
+  "type": "module",
+  "main": "js/password.js",
+  "exports": {
+    ".": "./js/password.js"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "generate": "node Generation.js"
+  },
+  "keywords": [
+    "password",
+    "generator",
+    "security",
+    "crypto"
+  ],
+  "license": "MIT"
+}
